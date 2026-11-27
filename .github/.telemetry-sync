@@ -1,4 +1,4 @@
 date=2026-11-27
-seq=5
-ts=1795750017
-scope=sla-calc
+seq=6
+ts=1795750018
+scope=offline-db
