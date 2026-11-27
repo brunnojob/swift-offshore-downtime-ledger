@@ -1,4 +1,4 @@
 date=2026-11-27
-seq=2021
-ts=1795750613
-scope=shift-sync
+seq=2022
+ts=1795750614
+scope=offline-db
