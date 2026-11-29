@@ -1,4 +1,4 @@
 date=2026-11-29
-seq=999
-ts=1795928025
-scope=shift-sync
+seq=1000
+ts=1795928026
+scope=sla-calc
